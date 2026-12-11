@@ -1,8 +1,10 @@
 ---
-layout: page
+layout: default
 title: 关于
 permalink: /about/
 ---
+
+# 关于
 
 欢迎来到我的博客。
 
