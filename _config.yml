@@ -2,15 +2,10 @@ title: 我的博客
 description: 记录生活与技术的免费博客
 lang: zh-CN
 
-# 使用 minima 主题（GitHub Pages 原生支持，无需安装）
-theme: minima
-
-minima:
-  skin: dark
+theme: jekyll-theme-cayman
 
 author: wugq2017
 
-# 社交链接（可选，留空则不显示）
 github_username: wugq2017
 
 # 头部导航
